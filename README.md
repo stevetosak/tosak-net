@@ -64,5 +64,5 @@ Time moves only when the clock is advanced, so the tests run the control loop
 on a fake clock.
 
 The platform the page describes is
-[hetzner-cloud-infra](https://github.com/stevetosak/hetzner-cloud-infra), and
+[kluster](https://github.com/stevetosak/kluster), and
 its documentation is on [docs.tosak.net](https://docs.tosak.net).
